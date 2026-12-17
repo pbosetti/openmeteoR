@@ -1,0 +1,20 @@
+Package: openmeteoR
+Title: Interface to the 'Open-Meteo' Weather APIs
+Version: 0.1.0
+Authors@R: person("Paolo", "Bosetti", email = "paolo.bosetti@unitn.it", role = c("aut", "cre"))
+Description: Query the free 'Open-Meteo' weather APIs
+    (<https://open-meteo.com/en/docs>): forecast, historical, ensemble,
+    seasonal, climate, marine, air quality, satellite, flood, elevation and
+    geocoding. Time series come back as data frames with parsed timestamps.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Imports:
+    httr2,
+    magrittr,
+    jsonlite
+Suggests:
+    testthat (>= 3.0.0),
+    xts
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.2
