@@ -2,10 +2,18 @@
 
 R interface to the free [Open-Meteo](https://open-meteo.com/en/docs) weather APIs.
 
+## Installation
+
 ```r
-remotes::install_local(".")   # from the package folder
+# install.packages("pak")
+pak::pak("pbosetti/openmeteoR")   # from GitHub
+pak::pak("local::.")              # or from a local clone (run in its folder)
+
 library(openmeteoR)
 ```
+
+`xts` is optional, needed only for `om_extract(..., xts = TRUE)`; add it with
+`pak::pak("xts")`.
 
 ## Piped interface
 
